@@ -162,7 +162,7 @@ export default function App() {
                   <h2 className="text-5xl md:text-6xl font-extralight tracking-tight text-jungle-foreground leading-tight drop-shadow-lg">
                     Step into the
                     <span className="block mt-2 bg-gradient-to-r from-jungle-glow via-jungle-primary to-jungle-glow bg-clip-text text-transparent animate-gradient drop-shadow-2xl">
-                      XXX Jungle Portal
+                      YYY Jungle Portal
                     </span>
                   </h2>
                   
