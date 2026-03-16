@@ -1,0 +1,305 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Neo-noir light mode - muted, desaturated tones */
+        --background: 0.98 0.005 240;
+        --foreground: 0.20 0.015 240;
+        
+        --card: 0.99 0.005 240;
+        --card-foreground: 0.20 0.015 240;
+        
+        --popover: 0.99 0.005 240;
+        --popover-foreground: 0.20 0.015 240;
+        
+        --primary: 0.45 0.08 260;
+        --primary-foreground: 0.98 0.005 240;
+        
+        --secondary: 0.92 0.01 240;
+        --secondary-foreground: 0.25 0.015 240;
+        
+        --muted: 0.94 0.008 240;
+        --muted-foreground: 0.50 0.02 240;
+        
+        --accent: 0.55 0.10 200;
+        --accent-foreground: 0.98 0.005 240;
+        
+        --destructive: 0.55 0.18 15;
+        --destructive-foreground: 0.98 0.005 240;
+        
+        --border: 0.88 0.01 240;
+        --input: 0.88 0.01 240;
+        --ring: 0.45 0.08 260;
+        
+        --chart-1: 0.55 0.12 260;
+        --chart-2: 0.60 0.10 200;
+        --chart-3: 0.50 0.08 280;
+        --chart-4: 0.65 0.15 180;
+        --chart-5: 0.58 0.12 220;
+        
+        /* Jungle theme - light mode */
+        --jungle-bg: 0.85 0.08 140;
+        --jungle-card: 0.92 0.05 140;
+        --jungle-foreground: 0.25 0.12 140;
+        --jungle-muted: 0.55 0.08 140;
+        --jungle-accent: 0.45 0.15 150;
+        --jungle-glow: 0.65 0.20 160;
+        --jungle-primary: 0.50 0.18 145;
+        --jungle-primary-hover: 0.45 0.20 145;
+        --jungle-input: 0.95 0.03 140;
+        --jungle-message: 0.96 0.02 140;
+    }
+
+    .dark {
+        /* Neo-noir dark mode - deep midnight blues with subtle purple/cyan accents */
+        --background: 0.12 0.02 250;
+        --foreground: 0.92 0.01 240;
+        
+        --card: 0.16 0.025 250;
+        --card-foreground: 0.92 0.01 240;
+        
+        --popover: 0.14 0.025 250;
+        --popover-foreground: 0.92 0.01 240;
+        
+        --primary: 0.65 0.12 260;
+        --primary-foreground: 0.12 0.02 250;
+        
+        --secondary: 0.20 0.03 250;
+        --secondary-foreground: 0.92 0.01 240;
+        
+        --muted: 0.22 0.03 250;
+        --muted-foreground: 0.60 0.04 240;
+        
+        --accent: 0.60 0.15 200;
+        --accent-foreground: 0.12 0.02 250;
+        
+        --destructive: 0.50 0.20 15;
+        --destructive-foreground: 0.92 0.01 240;
+        
+        --border: 0.25 0.03 250;
+        --input: 0.22 0.03 250;
+        --ring: 0.55 0.10 260;
+        
+        --chart-1: 0.60 0.15 260;
+        --chart-2: 0.65 0.12 200;
+        --chart-3: 0.55 0.10 280;
+        --chart-4: 0.70 0.18 180;
+        --chart-5: 0.62 0.14 220;
+        
+        /* Jungle theme - dark mode */
+        --jungle-bg: 0.18 0.10 140;
+        --jungle-card: 0.22 0.08 140;
+        --jungle-foreground: 0.85 0.08 145;
+        --jungle-muted: 0.50 0.10 140;
+        --jungle-accent: 0.40 0.18 150;
+        --jungle-glow: 0.70 0.25 160;
+        --jungle-primary: 0.45 0.20 145;
+        --jungle-primary-hover: 0.50 0.22 145;
+        --jungle-input: 0.20 0.08 140;
+        --jungle-message: 0.24 0.08 140;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "kern" 1, "liga" 1;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+    }
+    
+    /* Ephemeral selection styling */
+    ::selection {
+        background: oklch(var(--primary) / 0.25);
+        color: oklch(var(--foreground));
+    }
+    
+    /* Smooth focus rings with soft glow */
+    *:focus-visible {
+        outline: 2px solid oklch(var(--ring) / 0.5);
+        outline-offset: 2px;
+        box-shadow: 0 0 0 4px oklch(var(--ring) / 0.1);
+    }
+}
+
+@layer utilities {
+    /* Gradient utilities for ephemeral effects */
+    .bg-gradient-radial {
+        background-image: radial-gradient(circle, var(--tw-gradient-stops));
+    }
+    
+    /* Soft ambient glow effects */
+    .glow-subtle {
+        box-shadow: 
+            0 0 20px oklch(var(--primary) / 0.08),
+            0 0 40px oklch(var(--accent) / 0.05);
+    }
+    
+    .glow-on-hover {
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .glow-on-hover:hover {
+        box-shadow: 
+            0 0 25px oklch(var(--primary) / 0.15),
+            0 0 50px oklch(var(--accent) / 0.08),
+            0 4px 20px oklch(var(--primary) / 0.12);
+        transform: translateY(-1px);
+    }
+    
+    .glow-card-hover {
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .glow-card-hover:hover {
+        box-shadow: 
+            0 0 30px oklch(var(--primary) / 0.08),
+            0 0 60px oklch(var(--accent) / 0.05),
+            0 8px 32px oklch(var(--foreground) / 0.08);
+        transform: translateY(-2px);
+    }
+    
+    /* Animated gradient for text */
+    @keyframes gradient {
+        0%, 100% {
+            background-position: 0% 50%;
+        }
+        50% {
+            background-position: 100% 50%;
+        }
+    }
+    
+    .animate-gradient {
+        background-size: 200% 200%;
+        animation: gradient 8s ease infinite;
+    }
+}
+
+@layer components {
+    /* QR Code card styling */
+    .qr-code-card {
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .qr-code-card:hover {
+        border-color: oklch(var(--border) / 0.6);
+        box-shadow: 
+            0 0 25px oklch(var(--primary) / 0.08),
+            0 0 50px oklch(var(--accent) / 0.05),
+            0 8px 24px oklch(var(--foreground) / 0.06);
+    }
+    
+    .qr-code-container {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .qr-code-card:hover .qr-code-container {
+        box-shadow: 0 0 20px oklch(var(--primary) / 0.12);
+    }
+    
+    /* Jungle theme components */
+    .jungle-page-bg {
+        background: 
+            linear-gradient(135deg, oklch(var(--jungle-bg) / 0.4) 0%, oklch(var(--jungle-bg) / 0.6) 100%),
+            url('/assets/generated/jungle-background.dim_1920x1080.png') center/cover no-repeat;
+        background-attachment: fixed;
+    }
+    
+    .jungle-portal {
+        background: linear-gradient(135deg, oklch(var(--jungle-card) / 0.85) 0%, oklch(var(--jungle-card) / 0.75) 100%);
+        border: 1px solid oklch(var(--jungle-accent) / 0.3);
+        box-shadow: 
+            0 4px 12px oklch(var(--jungle-accent) / 0.15),
+            inset 0 1px 0 oklch(var(--jungle-glow) / 0.1);
+    }
+    
+    .jungle-portal-selected {
+        background: linear-gradient(135deg, oklch(var(--jungle-primary) / 0.25) 0%, oklch(var(--jungle-accent) / 0.20) 100%);
+        border: 1px solid oklch(var(--jungle-glow) / 0.5);
+        box-shadow: 
+            0 0 20px oklch(var(--jungle-glow) / 0.3),
+            0 0 40px oklch(var(--jungle-glow) / 0.15),
+            0 8px 24px oklch(var(--jungle-accent) / 0.2),
+            inset 0 1px 0 oklch(var(--jungle-glow) / 0.3);
+    }
+    
+    .jungle-portal-bg {
+        background: 
+            radial-gradient(ellipse at top, oklch(var(--jungle-accent) / 0.15) 0%, transparent 60%),
+            radial-gradient(ellipse at bottom, oklch(var(--jungle-primary) / 0.1) 0%, transparent 60%);
+    }
+    
+    .jungle-mist {
+        background: radial-gradient(ellipse at center, oklch(var(--jungle-glow) / 0.2) 0%, transparent 70%);
+        animation: mist-drift 8s ease-in-out infinite;
+    }
+    
+    .jungle-glow-effect {
+        background: radial-gradient(circle at center, oklch(var(--jungle-glow) / 0.3) 0%, transparent 60%);
+        filter: blur(8px);
+    }
+    
+    .jungle-foliage-frame {
+        background: 
+            linear-gradient(to right, oklch(var(--jungle-accent) / 0.15) 0%, transparent 10%, transparent 90%, oklch(var(--jungle-accent) / 0.15) 100%),
+            linear-gradient(to bottom, oklch(var(--jungle-accent) / 0.1) 0%, transparent 15%, transparent 85%, oklch(var(--jungle-accent) / 0.1) 100%);
+    }
+    
+    @keyframes mist-drift {
+        0%, 100% {
+            transform: translateX(0) translateY(0);
+            opacity: 0.3;
+        }
+        50% {
+            transform: translateX(10px) translateY(-5px);
+            opacity: 0.5;
+        }
+    }
+    
+    @keyframes pulse-slow {
+        0%, 100% {
+            opacity: 1;
+            transform: scale(1);
+        }
+        50% {
+            opacity: 0.7;
+            transform: scale(1.05);
+        }
+    }
+    
+    .animate-pulse-slow {
+        animation: pulse-slow 3s ease-in-out infinite;
+    }
+    
+    /* Restrained motion - respecting user preferences */
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+        
+        .animate-gradient,
+        .jungle-mist,
+        .animate-pulse-slow,
+        .animate-sway,
+        .animate-glow-pulse,
+        .animate-mist-drift {
+            animation: none;
+        }
+    }
+    
+    /* Smooth transitions for ephemeral feel */
+    * {
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+}

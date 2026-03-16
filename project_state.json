@@ -1,0 +1,1290 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 16,
+  "summary": "Project scope no longer includes per-chat room deep linking; chat room navigation should occur entirely within the application state without updating or relying on browser URLs for individual rooms.",
+  "implemented_features": [
+    {
+      "id": "feature-design-and-apply-a-coherent-frontend-visual-theme-that-conveys-an-ephemeral-fleeting-feeling-using-a-neo-noir-style-characterized-by-subtle-gradients-soft-glows-translucent-layers-and-restrained-motion-ensure-consistency-across-layout-color-palette-typography-and-interaction-states",
+      "title": "Design and apply a coherent frontend visual theme that conveys an ephemeral, fleeting feeling, using a neo-noir style characterized by subtle gradients, soft glows, translucent layers, and restrained motion. Ensure consistency across layout, color palette, typography, and interaction states.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0"
+        ],
+        "testIds": [
+          "REQ-1"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-add-internet-identity-authentication-to-the-app-by-wiring-the-existing-internetidentityprovider-at-the-application-root-and-exposing-login-and-logout-actions-in-the-ui",
+      "title": "Add Internet Identity authentication to the app by wiring the existing InternetIdentityProvider at the application root and exposing login and logout actions in the UI.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0"
+        ],
+        "testIds": [
+          "REQ-2"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-visible-authentication-control-in-the-header-that-allows-users-to-sign-in-with-internet-identity-when-anonymous-and-sign-out-when-authenticated-without-changing-the-existing-visual-theme",
+      "title": "Add a visible authentication control in the header that allows users to sign in with Internet Identity when anonymous and sign out when authenticated, without changing the existing visual theme.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/AuthControl.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0"
+        ],
+        "testIds": [
+          "REQ-3"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-authenticated-state-is-reflected-in-the-ui-e-g-show-a-connected-indicator-or-principal-short-form-using-the-existing-internet-identity-hook-without-editing-immutable-hook-files",
+      "title": "Ensure authenticated state is reflected in the UI (e.g., show a connected indicator or principal-short form) using the existing Internet Identity hook, without editing immutable hook files.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/components/AuthControl.tsx",
+          "frontend/src/components/PrincipalBadge.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0"
+        ],
+        "testIds": [
+          "REQ-4"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-investigate-why-most-ui-buttons-do-not-respond-to-user-interaction-and-identify-the-root-cause-ensuring-that-standard-button-components-correctly-receive-click-events",
+      "title": "Investigate why most UI buttons do not respond to user interaction and identify the root cause, ensuring that standard Button components correctly receive click events.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0"
+        ],
+        "testIds": [
+          "REQ-5"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-that-all-visible-buttons-in-the-main-application-ui-navigation-buttons-hero-cta-buttons-and-footer-ctas-are-interactive-and-respond-to-user-clicks-without-breaking-the-existing-visual-theme",
+      "title": "Ensure that all visible buttons in the main application UI (navigation buttons, hero CTA buttons, and footer CTAs) are interactive and respond to user clicks without breaking the existing visual theme.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0"
+        ],
+        "testIds": [
+          "REQ-6"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-for-buttons-that-are-intended-to-trigger-actions-or-navigation-wire-appropriate-onclick-handlers-such-as-placeholder-handlers-or-console-logging-so-user-interaction-can-be-verified",
+      "title": "For buttons that are intended to trigger actions or navigation, wire appropriate onClick handlers (such as placeholder handlers or console logging) so user interaction can be verified.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0"
+        ],
+        "testIds": [
+          "REQ-7"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-minimal-backend-data-model-for-text-based-chat-rooms-where-each-room-has-an-id-a-name-and-an-ordered-list-of-text-messages-using-only-in-canister-state-and-simple-motoko-data-structures",
+      "title": "Implement a minimal backend data model for text-based chat rooms where each room has an ID, a name, and an ordered list of text messages, using only in-canister state and simple Motoko data structures.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-8"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-expose-backend-methods-to-a-list-existing-rooms-b-create-a-new-room-with-a-name-c-fetch-messages-for-a-room-and-d-append-a-new-text-message-to-a-room-without-any-real-time-streaming-or-webrtc-related-logic",
+      "title": "Expose backend methods to (a) list existing rooms, (b) create a new room with a name, (c) fetch messages for a room, and (d) append a new text message to a room, without any real-time, streaming, or WebRTC-related logic.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-9"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-very-simple-frontend-ui-that-allows-an-authenticated-user-to-see-a-list-of-chat-rooms-create-a-new-room-by-entering-a-name-and-select-a-room-to-view-its-messages",
+      "title": "Build a very simple frontend UI that allows an authenticated user to see a list of chat rooms, create a new room by entering a name, and select a room to view its messages.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/features/chat/ChatPage.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-10"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-basic-text-input-and-send-button-in-the-selected-room-view-so-a-user-can-submit-a-plain-text-message-which-is-sent-to-the-backend-and-then-re-fetched-to-update-the-message-list",
+      "title": "Add a basic text input and send button in the selected room view so a user can submit a plain text message, which is sent to the backend and then re-fetched to update the message list.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/ChatPage.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-11"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-use-a-simple-fetch-after-send-pattern-manual-refresh-or-automatic-re-fetch-after-actions-for-updating-messages-explicitly-avoiding-real-time-updates-subscriptions-or-complex-synchronization",
+      "title": "Use a simple fetch-after-send pattern (manual refresh or automatic re-fetch after actions) for updating messages, explicitly avoiding real-time updates, subscriptions, or complex synchronization.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo",
+          "frontend/src/features/chat/ChatPage.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-12"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-visible-qr-code-on-the-home-page-that-encodes-the-url-https-clean-gray-h9m-draft-dev-caffeine-xyz-and-is-displayed-as-part-of-the-main-home-view-without-disrupting-the-existing-neo-noir-visual-theme",
+      "title": "Add a visible QR code on the home page that encodes the URL https://clean-gray-h9m-draft.dev.caffeine.xyz and is displayed as part of the main (Home) view without disrupting the existing neo-noir visual theme.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-13"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-chat-room-discovery-experience-to-use-a-deeper-jungle-theme-where-browsing-rooms-feels-like-exploring-dense-foliage-and-discovering-hidden-entry-portals-while-preserving-existing-chat-functionality-and-navigation",
+      "title": "Redesign the chat room discovery experience to use a deeper jungle theme where browsing rooms feels like exploring dense foliage and discovering hidden entry portals, while preserving existing chat functionality and navigation.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/ChatPage.tsx",
+          "frontend/src/features/chat/components/JungleRoomPortalCard.tsx",
+          "frontend/tailwind.config.js"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-17"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-visual-styling-of-the-room-list-so-each-chat-room-appears-as-a-distinct-jungle-portal-element-e-g-organic-shapes-layered-foliage-depth-cues-subtle-glow-or-mist-effects-that-clearly-indicates-interactivity-and-selection-state",
+      "title": "Update the visual styling of the room list so each chat room appears as a distinct jungle portal element (e.g., organic shapes, layered foliage, depth cues, subtle glow or mist effects) that clearly indicates interactivity and selection state.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/ChatPage.tsx",
+          "frontend/src/features/chat/components/JungleRoomPortalCard.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-18"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-enhance-the-overall-chatpage-layout-with-jungle-inspired-background-treatments-such-as-gradients-textures-or-silhouettes-of-leaves-and-vines-that-increase-immersion-without-reducing-text-readability-or-usability",
+      "title": "Enhance the overall ChatPage layout with jungle-inspired background treatments (such as gradients, textures, or silhouettes of leaves and vines) that increase immersion without reducing text readability or usability.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/ChatPage.tsx",
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-19"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-introduce-subtle-restrained-motion-and-hover-animations-for-room-portal-elements-e-g-gentle-sway-light-pulse-or-reveal-on-hover-to-reinforce-the-feeling-of-uncovering-hidden-chats-without-adding-complex-interactions-or-real-time-behavior",
+      "title": "Introduce subtle, restrained motion and hover animations for room portal elements (e.g., gentle sway, light pulse, or reveal-on-hover) to reinforce the feeling of uncovering hidden chats, without adding complex interactions or real-time behavior.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/components/JungleRoomPortalCard.tsx",
+          "frontend/tailwind.config.js"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-20"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-home-front-page-visual-theme-so-that-it-immediately-reads-as-a-tropical-jungle-on-first-load-replacing-the-current-neo-noir-emphasis-with-dense-greenery",
+      "title": "Redesign the Home (front) page visual theme so that it immediately reads as a tropical jungle on first load, replacing the current neo-noir emphasis with dense greenery.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/index.css"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-21"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-add-prominent-jungle-background-treatments-to-the-home-page-including-layered-foliage-depth-ferns-broad-leaves-hanging-lianas-vines-and-a-humid-tropical-atmosphere-while-keeping-text-readable",
+      "title": "Add prominent jungle background treatments to the Home page, including layered foliage depth (ferns, broad leaves), hanging lianas/vines, and a humid tropical atmosphere, while keeping text readable.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/tailwind.config.js"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-22"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-apply-jungle-styling-to-the-home-page-hero-section-ctas-and-feature-cards-so-they-visually-align-with-the-existing-jungle-theme-used-in-the-chatpage-creating-a-consistent-jungle-identity-across-the-app",
+      "title": "Apply jungle styling to the Home page hero section, CTAs, and feature cards so they visually align with the existing jungle theme used in the ChatPage, creating a consistent jungle identity across the app.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-23"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-introduce-subtle-restrained-jungle-motion-effects-on-the-home-page-e-g-gentle-leaf-sway-drifting-mist-soft-green-glow-accents-that-enhance-immersion-without-distracting-from-usability-or-accessibility",
+      "title": "Introduce subtle, restrained jungle motion effects on the Home page (e.g., gentle leaf sway, drifting mist, soft green glow accents) that enhance immersion without distracting from usability or accessibility.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-24"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-remove-all-functionality-that-reads-a-chat-room-id-from-the-browser-url-and-automatically-selects-or-navigates-to-a-room-based-on-url-parameters",
+      "title": "Remove all functionality that reads a chat room ID from the browser URL and automatically selects or navigates to a room based on URL parameters.",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/ChatPage.tsx",
+          "frontend/src/features/chat/useRoomDeepLink.ts",
+          "frontend/src/utils/urlParams.ts"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-25"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-stop-updating-the-browser-url-when-a-chat-room-is-selected-or-deselected-so-that-room-navigation-occurs-entirely-in-in-memory-application-state",
+      "title": "Stop updating the browser URL when a chat room is selected or deselected so that room navigation occurs entirely in in-memory application state.",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/features/chat/ChatPage.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-26"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-remove-or-bypass-the-room-deep-link-handling-logic-so-that-errors-related-to-invalid-or-missing-room-urls-are-no-longer-shown-to-users",
+      "title": "Remove or bypass the room deep-link handling logic so that errors related to invalid or missing room URLs are no longer shown to users.",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/ChatPage.tsx",
+          "frontend/src/features/chat/useRoomDeepLink.ts"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-27"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-chat-page-and-home-page-no-longer-conditionally-change-behavior-based-on-a-room-parameter-in-the-url",
+      "title": "Ensure the Chat page and Home page no longer conditionally change behavior based on a room parameter in the URL.",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/features/chat/ChatPage.tsx",
+          "frontend/src/utils/urlParams.ts"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-28"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-project-name-to-wabi-sabi-chat-across-user-visible-surfaces-including-the-html-document-title-header-branding-text-footer-branding-text-and-any-other-visible-app-name-references",
+      "title": "Change the project name to \"wabi-sabi-chat\" across user-visible surfaces, including the HTML document title, header branding text, footer branding text, and any other visible app name references.",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/index.html",
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-29"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-when-a-user-is-authenticated-and-has-an-existing-user-profile-automatically-show-the-chat-room-list-view-without-requiring-an-extra-navigation-click",
+      "title": "When a user is authenticated and has an existing user profile, automatically show the chat room list view without requiring an extra navigation click.",
+      "reqIds": [
+        "REQ-31"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-31"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-that-anonymous-users-or-authenticated-users-without-a-completed-profile-continue-to-see-the-home-and-profile-setup-flows-as-before",
+      "title": "Ensure that anonymous users or authenticated users without a completed profile continue to see the home and profile setup flows as before.",
+      "reqIds": [
+        "REQ-32"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-32"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-that-an-authenticated-user-with-the-internet-identity-principal-is-granted-the-required-user-role-in-the-backend-access-control-system-so-they-can-list-rooms-create-rooms-and-read-send-messages",
+      "title": "Ensure that an authenticated user with the Internet Identity principal is granted the required `user` role in the backend access control system so they can list rooms, create rooms, and read/send messages.",
+      "reqIds": [
+        "REQ-33"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-33"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-on-first-authenticated-access-automatically-assign-the-caller-the-user-role-if-they-do-not-already-have-a-role-so-normal-chat-functionality-works-without-manual-admin-intervention",
+      "title": "On first authenticated access, automatically assign the caller the `user` role if they do not already have a role, so normal chat functionality works without manual admin intervention.",
+      "reqIds": [
+        "REQ-34"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-34"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-frontend-to-handle-backend-authorization-errors-gracefully-by-showing-a-clear-message-in-english-if-the-user-is-authenticated-but-lacks-permission-to-view-or-create-chat-rooms-instead-of-silently-showing-empty-lists",
+      "title": "Update the frontend to handle backend authorization errors gracefully by showing a clear message (in English) if the user is authenticated but lacks permission to view or create chat rooms, instead of silently showing empty lists.",
+      "reqIds": [
+        "REQ-35"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/ChatPage.tsx",
+          "frontend/src/hooks/useQueries.ts"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-35"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-verify-that-after-successful-login-the-chatpage-queries-listrooms-createroom-getroommessages-appendmessage-are-executed-with-an-authenticated-actor-and-are-not-blocked-by-missing-permissions-or-trapped-errors",
+      "title": "Verify that after successful login, the ChatPage queries (`listRooms`, `createRoom`, `getRoomMessages`, `appendMessage`) are executed with an authenticated actor and are not blocked by missing permissions or trapped errors.",
+      "reqIds": [
+        "REQ-36"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo",
+          "frontend/src/features/chat/ChatPage.tsx",
+          "frontend/src/hooks/useQueries.ts"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-36"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-that-an-authenticated-user-viewing-the-chatpage-always-has-access-to-a-visible-logout-sign-out-control-using-the-existing-authcontrol-component-without-changing-the-current-visual-theme",
+      "title": "Ensure that an authenticated user viewing the ChatPage always has access to a visible logout (sign out) control, using the existing AuthControl component, without changing the current visual theme.",
+      "reqIds": [
+        "REQ-37"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/features/chat/ChatPage.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-37"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-existing-authcontrol-component-in-the-chatpage-or-its-surrounding-layout-so-that-the-logout-button-is-accessible-while-browsing-chat-rooms-and-messages",
+      "title": "Render the existing AuthControl component in the ChatPage (or its surrounding layout) so that the logout button is accessible while browsing chat rooms and messages.",
+      "reqIds": [
+        "REQ-38"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/components/AuthControl.tsx",
+          "frontend/src/features/chat/ChatPage.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-38"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-authorization-flow-so-that-authenticated-users-with-internet-identity-are-correctly-recognized-as-having-the-user-role-when-sending-messages-allowing-appendmessage-to-succeed-without-an-authorization-error",
+      "title": "Fix the authorization flow so that authenticated users with Internet Identity are correctly recognized as having the `user` role when sending messages, allowing appendMessage to succeed without an authorization error.",
+      "reqIds": [
+        "REQ-39"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo",
+          "frontend/src/features/chat/ChatPage.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-39"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-verify-that-appendmessage-is-always-called-with-an-authenticated-actor-non-anonymous-identity-after-login-and-that-actor-initialization-does-not-regress-to-an-anonymous-actor-during-chatpage-usage",
+      "title": "Verify that appendMessage is always called with an authenticated actor (non-anonymous identity) after login, and that actor initialization does not regress to an anonymous actor during ChatPage usage.",
+      "reqIds": [
+        "REQ-40"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/components/AuthControl.tsx",
+          "frontend/src/features/chat/ChatPage.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-40"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-backend-auto-assignment-logic-ensureuseraccess-reliably-assigns-the-user-role-on-first-authenticated-interaction-and-does-not-trap-for-valid-authenticated-callers-when-sending-messages",
+      "title": "Ensure the backend auto-assignment logic (ensureUserAccess) reliably assigns the `user` role on first authenticated interaction and does not trap for valid authenticated callers when sending messages.",
+      "reqIds": [
+        "REQ-41"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-41"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-visible-qr-code-in-the-top-bar-header-that-links-to-https-clean-gray-h9m-draft-dev-caffeine-xyz-displayed-alongside-existing-header-controls-without-disrupting-the-current-jungle-visual-theme",
+      "title": "Add a visible QR code in the top bar (header) that links to https://clean-gray-h9m-draft.dev.caffeine.xyz/, displayed alongside existing header controls without disrupting the current jungle visual theme.",
+      "reqIds": [
+        "REQ-42"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-42"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-reuse-the-existing-generated-qr-code-image-that-encodes-https-clean-gray-h9m-draft-dev-caffeine-xyz-and-render-it-at-an-appropriate-small-size-suitable-for-the-header",
+      "title": "Reuse the existing generated QR code image that encodes https://clean-gray-h9m-draft.dev.caffeine.xyz/ and render it at an appropriate small size suitable for the header.",
+      "reqIds": [
+        "REQ-43"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-43"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-qr-code-in-the-top-bar-is-accessible-with-appropriate-alt-text-in-english-indicating-that-it-links-to-https-clean-gray-h9m-draft-dev-caffeine-xyz",
+      "title": "Ensure the QR code in the top bar is accessible, with appropriate alt text in English indicating that it links to https://clean-gray-h9m-draft.dev.caffeine.xyz/.",
+      "reqIds": [
+        "REQ-44"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-44"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-user-profile-button-in-the-top-right-header-area-that-is-visible-only-to-authenticated-users-and-clearly-indicates-access-to-profile-settings",
+      "title": "Add a user profile button in the top-right header area that is visible only to authenticated users and clearly indicates access to profile settings.",
+      "reqIds": [
+        "REQ-45"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/AuthControl.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-45"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-user-profile-button-is-clicked-open-a-profile-settings-ui-that-allows-the-authenticated-user-to-view-and-edit-their-current-user-name",
+      "title": "When the user profile button is clicked, open a profile settings UI that allows the authenticated user to view and edit their current user name.",
+      "reqIds": [
+        "REQ-46"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/ProfileSettingsDialog.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-46"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-pre-fill-the-profile-settings-form-with-the-user-s-existing-name-from-their-saved-user-profile",
+      "title": "Pre-fill the profile settings form with the user's existing name from their saved user profile.",
+      "reqIds": [
+        "REQ-47"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/components/ProfileSettingsDialog.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-47"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-allow-the-user-to-submit-a-new-user-name-and-persist-the-change-by-updating-the-caller-s-user-profile-via-the-existing-user-profile-backend-logic",
+      "title": "Allow the user to submit a new user name and persist the change by updating the caller's user profile via the existing user profile backend logic.",
+      "reqIds": [
+        "REQ-48"
+      ],
+      "evidence": {
+        "files": [
+          "backend/main.mo",
+          "frontend/src/components/ProfileSettingsDialog.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-48"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-after-a-successful-name-update-refresh-cached-user-profile-data-so-the-updated-name-is-immediately-reflected-in-the-ui-without-requiring-a-logout-or-page-reload",
+      "title": "After a successful name update, refresh cached user profile data so the updated name is immediately reflected in the UI without requiring a logout or page reload.",
+      "reqIds": [
+        "REQ-49"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/components/AuthControl.tsx",
+          "frontend/src/components/ProfileSettingsDialog.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-49"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-all-user-facing-labels-buttons-validation-messages-and-errors-in-the-profile-settings-ui-are-written-in-clear-english",
+      "title": "Ensure all user-facing labels, buttons, validation messages, and errors in the profile settings UI are written in clear English.",
+      "reqIds": [
+        "REQ-50"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/components/ProfileSettingsDialog.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-50"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-there-is-a-clearly-visible-and-discoverable-entry-point-in-the-authenticated-ui-e-g-a-profile-button-in-the-top-right-header-that-allows-users-to-open-the-profile-settings-and-edit-their-user-name",
+      "title": "Ensure there is a clearly visible and discoverable entry point in the authenticated UI (e.g., a profile button in the top-right header) that allows users to open the profile settings and edit their user name.",
+      "reqIds": [
+        "REQ-51"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-51"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-wire-the-existing-profilesettingsdialog-component-so-that-it-reliably-opens-when-the-authenticated-user-activates-the-profile-entry-point-without-requiring-navigation-to-a-separate-page",
+      "title": "Wire the existing ProfileSettingsDialog component so that it reliably opens when the authenticated user activates the profile entry point, without requiring navigation to a separate page.",
+      "reqIds": [
+        "REQ-52"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-52"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-profile-entry-point-is-visible-only-to-authenticated-users-and-is-present-on-all-relevant-authenticated-views-including-the-chat-page-so-users-can-always-find-where-to-edit-their-username",
+      "title": "Ensure the profile entry point is visible only to authenticated users and is present on all relevant authenticated views (including the chat page), so users can always find where to edit their username.",
+      "reqIds": [
+        "REQ-53"
+      ],
+      "evidence": {
+        "files": [
+          "frontend/src/App.tsx"
+        ],
+        "components": [
+          "core-infrastructure@1.0.1",
+          "shadcn-ui@1.0.0",
+          "build-template-react@1.0.0",
+          "initial-app@1.0.0",
+          "github-export-icp-cli@1.0.0",
+          "authorization@4.0.0"
+        ],
+        "testIds": [
+          "REQ-53"
+        ],
+        "confidence": "high"
+      },
+      "version": 1
+    }
+  ],
+  "active_requests": [
+    {
+      "id": "AR-2",
+      "summary": "Update project metadata to use \"wabi-sabi-chat\" as the project name where applicable in package configuration files.",
+      "reqIds": [
+        "REQ-30"
+      ],
+      "status": "pending"
+    }
+  ],
+  "architectural_notes": [
+    "Plan to integrate Internet Identity for user authentication and identity management.",
+    "Rooms and chats should be implemented in the simplest possible way (e.g., basic text chat with minimal state), explicitly excluding WebRTC or other complex real-time technologies.",
+    "Home page should display a QR code that encodes the application URL (https://clean-gray-h9m-draft.dev.caffeine.xyz) so users can easily open the app on another device.",
+    "Evolve the visual and interaction design toward a deeper jungle exploration theme, where discovering chat rooms feels like digging through dense jungle layers and uncovering hidden portals rather than selecting from a plain list.",
+    "Front page visual design must explicitly feature tropical jungle elements such as ferns, lianas, and dense foliage so the jungle theme is unmistakable at first glance, not just implied through abstract styling.",
+    "Add a visible QR code linking to https://clean-gray-h9m-draft.dev.caffeine.xyz/ in the application’s top bar/header so it is always accessible while navigating the app.",
+    "Add a user profile control in the top-right of the application header that opens a profile menu, allowing authenticated users to view and change their user name."
+  ],
+  "known_issues": [
+    "Most UI buttons are not responding to user interaction; only the Login button functions as expected.",
+    "Overall application functionality is largely non-working at the moment, motivating a reset to the simplest possible implementation.",
+    "Current front page visuals do not sufficiently communicate a jungle theme; users report the theme still does not read as jungle.",
+    "After logging in, users cannot see the list of chat rooms or create a new chat room, despite being authenticated.",
+    "When logged in and viewing the chat interface, the logout button is not visible or accessible to the user.",
+    "Authenticated users may see an authorization error (\"You do not have permission to send messages\") when attempting to send chat messages, indicating a backend role/permission or authenticated-actor issue.",
+    "Users report that there is no visible or discoverable place in the UI to edit their user name, despite profile editing being expected after authentication."
+  ],
+  "requiresBackendChanges": false,
+  "requiresFrontendChanges": true,
+  "isFixRequest": true,
+  "gameProjectType": "none",
+  "projectName": "wabi-sabi-chat"
+}

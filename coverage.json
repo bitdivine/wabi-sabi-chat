@@ -1,0 +1,62 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-01-27T10:39:58.290Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-51",
+        "summary": "Ensure there is a clearly visible and discoverable entry point in the authenticated UI (e.g., a profile button in the top-right header) that allows users to open the profile settings and edit their user name.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/ProfileEntryPoint.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-52",
+        "summary": "Wire the existing ProfileSettingsDialog component so that it reliably opens when the authenticated user activates the profile entry point, without requiring navigation to a separate page.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ProfileSettingsDialog.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-53",
+        "summary": "Ensure the profile entry point is visible only to authenticated users and is present on all relevant authenticated views (including the chat page), so users can always find where to edit their username.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/Chat.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "frontend-file-summaries.txt",
+    "frontend/src/App.tsx",
+    "frontend/src/features/chat/ChatPage.tsx",
+    "implementation-plan.json",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

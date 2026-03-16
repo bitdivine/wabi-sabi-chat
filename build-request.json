@@ -1,0 +1,99 @@
+{
+  "kind": "build_request",
+  "title": "Ensure users have a visible, discoverable place to edit their username",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-51",
+      "text": "Ensure there is a clearly visible and discoverable entry point in the authenticated UI (e.g., a profile button in the top-right header) that allows users to open the profile settings and edit their user name.",
+      "target": "frontend",
+      "source": {
+        "message_ids": [
+          "msg-1"
+        ],
+        "quotes": [
+          "I stil lneed a place where users can edit hteir username"
+        ]
+      }
+    },
+    {
+      "id": "REQ-52",
+      "text": "Wire the existing ProfileSettingsDialog component so that it reliably opens when the authenticated user activates the profile entry point, without requiring navigation to a separate page.",
+      "target": "frontend",
+      "source": {
+        "message_ids": [
+          "msg-1"
+        ],
+        "quotes": [
+          "I stil lneed a place where users can edit hteir username"
+        ]
+      }
+    },
+    {
+      "id": "REQ-53",
+      "text": "Ensure the profile entry point is visible only to authenticated users and is present on all relevant authenticated views (including the chat page), so users can always find where to edit their username.",
+      "target": "frontend",
+      "source": {
+        "message_ids": [
+          "msg-1"
+        ],
+        "quotes": [
+          "I stil lneed a place where users can edit hteir username"
+        ]
+      }
+    }
+  ],
+  "acceptance_criteria": [
+    {
+      "id": "AC-51",
+      "text": "When logged in, the user can immediately see a profile-related control in the UI that clearly indicates access to profile or settings.",
+      "target": "frontend",
+      "source": {
+        "message_ids": [
+          "msg-1"
+        ]
+      }
+    },
+    {
+      "id": "AC-52",
+      "text": "Clicking the profile control opens a dialog or panel where the current user name is pre-filled and can be edited and saved.",
+      "target": "frontend",
+      "source": {
+        "message_ids": [
+          "msg-1"
+        ]
+      }
+    },
+    {
+      "id": "AC-53",
+      "text": "After saving a new user name, the updated name is persisted and reflected in the UI without requiring a logout or full page reload.",
+      "target": "frontend",
+      "source": {
+        "message_ids": [
+          "msg-1"
+        ]
+      }
+    }
+  ],
+  "constraints": [
+    "Do not modify immutable frontend paths listed in the system context.",
+    "Reuse the existing ProfileSettingsDialog and user profile backend APIs instead of creating new profile-editing logic."
+  ],
+  "non_goals": [
+    "Adding additional profile fields beyond the user name.",
+    "Redesigning the overall visual theme or header layout beyond what is necessary for discoverability."
+  ],
+  "image_requirements": {
+    "required": [],
+    "edits": []
+  },
+  "context_slicing": {
+    "relevant_files_hint": [
+      "frontend/src/components/ProfileSettingsDialog.tsx"
+    ],
+    "retrieved_memories": [],
+    "user_preferences": [],
+    "assumptions": [],
+    "open_questions": []
+  }
+}

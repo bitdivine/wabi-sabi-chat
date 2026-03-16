@@ -1,0 +1,50 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-01-27T10:39:58.271Z",
+  "summary": "The diff implements a discoverable authenticated profile entry point (via AuthControl), wires it to open the existing ProfileSettingsDialog without navigation, and ensures it’s available on authenticated views including the chat page. It also includes additional unrelated UI/theme and chat-navigation changes not requested by this BuildRequest.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Major jungle-themed visual redesign (background layers, theme tokens, animations, portal UI styling) beyond what’s necessary for username edit discoverability.",
+      "reason": "BuildRequest non-goal explicitly says not to redesign overall visual theme/layout beyond what’s necessary; the diff adds extensive theme assets/styles and UI effects.",
+      "evidence": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js",
+        "frontend/src/features/chat/components/JungleRoomPortalCard.tsx"
+      ]
+    },
+    {
+      "description": "Removal/deprecation of chat room deep linking and URL param behavior.",
+      "reason": "Not requested by any requirement; BuildRequest focuses only on providing a visible entry point to edit username and wiring ProfileSettingsDialog.",
+      "evidence": [
+        "frontend/src/features/chat/useRoomDeepLink.ts",
+        "frontend/src/utils/urlParams.ts",
+        "project_state.json"
+      ]
+    },
+    {
+      "description": "Enhanced authorization error handling/messaging and an auto-initialization flow that creates a room to trigger role assignment.",
+      "reason": "Not part of the profile/username editing entry point requirements.",
+      "evidence": [
+        "frontend/src/hooks/useQueries.ts",
+        "frontend/src/features/chat/ChatPage.tsx"
+      ]
+    },
+    {
+      "description": "App behavior change to auto-navigate authenticated users with profiles to the chat page.",
+      "reason": "Not requested; requirements only mention presence of profile entry point across authenticated views and opening the dialog.",
+      "evidence": [
+        "frontend/src/App.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/App.tsx",
+    "frontend/src/features/chat/ChatPage.tsx",
+    "project_state.json"
+  ]
+}

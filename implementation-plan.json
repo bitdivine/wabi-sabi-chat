@@ -1,0 +1,55 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Authenticated profile entry point to open ProfileSettingsDialog for username editing",
+  "requirements": [
+    {
+      "id": "REQ-51",
+      "summary": "Add a clearly visible profile/settings control in the authenticated UI header that opens username editing.",
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add a discoverable profile entry point (e.g., button/avatar in top-right header area) that is only rendered for authenticated users; use the existing authorization/authentication state from the \"authorization\" component to determine authenticated state (verify the component's usage instructions before implementing)."
+        },
+        {
+          "path": "frontend/src/components/ProfileEntryPoint.tsx",
+          "operation": "create",
+          "description": "Create a small, reusable profile entry-point UI control that can display the current user name when available and triggers opening profile settings; rely on the existing user profile fetch state from the \"authorization\" component patterns (getCallerUserProfile) (verify the component's usage instructions before implementing)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-52",
+      "summary": "Wire the existing ProfileSettingsDialog to open reliably from the profile entry point without navigating to a separate page.",
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProfileSettingsDialog.tsx",
+          "operation": "modify",
+          "description": "Ensure the dialog supports controlled open/close via props (or confirm existing support) and that saving a new user name uses the existing user profile backend APIs (saveCallerUserProfile) without introducing new profile-edit logic; after save, trigger UI refresh via cache invalidation/refetch so the updated name is immediately reflected (verify the component's usage instructions before implementing)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Instantiate and wire ProfileSettingsDialog at the authenticated layout level with shared open/close state so it opens from the header profile entry point without route navigation; connect it to the current user profile query so the current name is pre-filled (reuse existing profile API hooks/queries per the \"authorization\" component guidance) (verify the component's usage instructions before implementing)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-53",
+      "summary": "Show the profile entry point only for authenticated users across all authenticated views (including chat) so it is always available.",
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure the authenticated layout (shared header) is used across all authenticated routes/views (including chat) and that unauthenticated users do not see the profile entry point; base the guard on the existing \"authorization\" component authentication state (verify the component's usage instructions before implementing)."
+        },
+        {
+          "path": "frontend/src/pages/Chat.tsx",
+          "operation": "modify",
+          "description": "Confirm the chat view is rendered within the authenticated layout that includes the shared header/profile entry point (no separate page navigation required to edit username); adjust wiring/imports if chat currently bypasses the shared authenticated shell (verify the component's usage instructions before implementing)."
+        }
+      ]
+    }
+  ]
+}
